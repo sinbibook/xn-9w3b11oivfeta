@@ -1,0 +1,3780 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "generatedAt": "2026-12-07T06:33:28.481704514Z",
+    "templateType": "trip_g",
+    "propertyId": "ffbde41a-f4df-428b-a7b8-e622093df24a",
+    "homepageId": "01a1ed35-8c36-7aa0-acd6-46498496ca37"
+  },
+  "property": {
+    "id": "ffbde41a-f4df-428b-a7b8-e622093df24a",
+    "name": "삼척 케이비치 펜션",
+    "nameEn": "Samcheok Kbichi Pension",
+    "description": "가족,커플과 함께 보낼 수 있는 쾌적한 객실을 보유하며, 강원도 푸른 바닷가 용화해변,장호항 차량 5분거리에 있습니다.",
+    "subtitle": "",
+    "address": "강원 삼척시 근덕면 장호길 30 삼척 케이비치펜션",
+    "latitude": 37.28475520117028,
+    "longitude": 129.31408054375572,
+    "contactPhone": [
+      "070-4376-6831"
+    ],
+    "contactEmail": "",
+    "checkin": "15:00",
+    "checkout": "11:00",
+    "checkInOutInfo": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 22시 이후 입실 시 펜션에 사전 연락 필요",
+    "usageGuide": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 22시 이후 입실 시 펜션에 사전 연락 필요\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 36개월 이상~8세 미만\n- 유아: 36개월 미만\n\n[추가요금]\n- 결제방법: 후결제(현장결제)\n※ 인당 침구 1채 포함\n※ 최대인원 초과 입실 불가\n※ 사전에 예약된 인원 외 입실 불가\n\n[공용바베큐]\n- 바베큐 형태: 숯불 (1층에 위치한 바베큐장 이용, 옥상 이용 불가)\n- 이용 요금: 1테이블 (숯 + 그릴) 당 25,000원 (1박기준/현장결제)\n- 이용 시간: 입실 후 ~ 22:00\n- 신청 시간: 입실 후 ~ 19:00 \n- 준비 소요시간: 20분\n- 우천 시 이용 가능\n※ 동절기 (12월 ~ 2월) 바베큐 이용 불가 \n※ 숯/그릴 개인 지참 불가\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 객실 별 냉난방 및 도어락 설치\n- 탈수실 (하절기 운영, 무료, 이용 시간 규제 없음)\n\n- 마트: 하나로마트 원덕농협임원점 (차량 10분)\n- 편의점: GS25 삼척장호항점 (도보 3~4분)\n\n[주차장]\n- 주차장 보유\n- 주차 대수: 총 10대 정도 가능",
+    "reservationGuide": "",
+    "province": "도/시",
+    "city": "시/군/구",
+    "domain": "xn--9w3b11oivfeta.kr",
+    "realtimeBookingId": "https://booking.naver.com/booking/3/bizes/559097",
+    "ybsId": "56592",
+    "tripPropertyId": "2504",
+    "partnerType": "distributor_a",
+    "tripProviderName": "트립일레븐",
+    "amenities": [
+      "주차장",
+      "공용화장실"
+    ],
+    "nearbyAttractions": [
+      "바다(도보5분)",
+      "일출/일몰"
+    ],
+    "services": [ ],
+    "propertyThemes": [ ],
+    "propertyTypes": [ ],
+    "businessInfo": {
+      "businessName": "케이비치",
+      "businessNumber": "713-07-01045",
+      "representativeName": "권인자",
+      "businessAddress": "강원도 삼척시 근덕면 장호길 30",
+      "businessPhone": "",
+      "businessEmail": "",
+      "businessType": "corporate",
+      "businessCategory": "숙박업",
+      "eCommerceRegistrationNumber": ""
+    },
+    "contractInfo": {
+      "contractStartDate": "2025-09-10T00:00:00.000Z",
+      "contractEndDate": "2025-09-12T00:00:00.000Z",
+      "contractStatus": "active",
+      "contactName": "담당자명",
+      "contactEmail": "담당자 이메일",
+      "contactPhone": "담당자 전화번호",
+      "paymentTerms": null,
+      "cancellationPolicy": null,
+      "bankName": "은행명",
+      "accountNumber": "계좌번호",
+      "accountHolder": "예금주",
+      "commissionRate": 0,
+      "securityDeposit": 0
+    },
+    "facilities": [
+      {
+        "id": "b9a28160-33ee-4797-9660-a99fe01b660e",
+        "name": "공용바베큐",
+        "description": "",
+        "usageGuide": "- 바베큐 형태: 숯불 (1층에 위치한 바베큐장 이용, 옥상 이용 불가)\n- 이용 요금: 1테이블 (숯 + 그릴) 당 25,000원 (1박기준/현장결제)\n- 이용 시간: 입실 후 ~ 22:00\n- 신청 시간: 입실 후 ~ 19:00 \n- 준비 소요시간: 20분\n- 우천 시 이용 가능\n※ 동절기 (12월 ~ 2월) 바베큐 이용 불가 \n※ 숯/그릴 개인 지참 불가",
+        "displayOrder": 0,
+        "images": [
+          {
+            "id": "01a1ed3e-6274-726d-8aa1-1dadde459e54",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/b9a28160-33ee-4797-9660-a99fe01b660e/main/1794981649938-gze1ez5jhj.webp",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a1ed3e-633d-7798-a5f3-1be14370fc32",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/b9a28160-33ee-4797-9660-a99fe01b660e/main/1794981649930-6d90susk8y.webp",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a1ed3e-6608-7a06-8a76-14a1130930bc",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/b9a28160-33ee-4797-9660-a99fe01b660e/main/1794981649937-nprro8xind.webp",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a1ed3e-6344-79d3-bc09-dbaf49faed41",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/b9a28160-33ee-4797-9660-a99fe01b660e/main/1794981649939-2uhx48p2rt.webp",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a1ed3e-6286-787f-98d9-6763f63c8a06",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/b9a28160-33ee-4797-9660-a99fe01b660e/main/1794981649936-sykh7or92e.webp",
+            "sortOrder": 4,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a1ed3e-62bf-7510-983c-48f0cf5df421",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/b9a28160-33ee-4797-9660-a99fe01b660e/main/1794981649931-8iq6kguyj5.webp",
+            "sortOrder": 5,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "2380838f-d5f0-4df1-8898-bc41e31286ae",
+        "name": "편의 및 주변 시설",
+        "description": "[레일바이크]\n차량 2분 거리에 레일바이크 정거장이 위치해 있습니다.\n레일바이크로 여행의 색다른 즐거움을 느껴보세요!\n\n[장호해변]\n차량 3분 거리에 위치한 장호해변,\n한적하고 조용한 해변을 거닐며 여유를 느껴보세요.",
+        "usageGuide": "- 와이파이 보유\n- 객실 별 냉난방 및 도어락 설치\n- 탈수실 (하절기 운영, 무료, 이용 시간 규제 없음)\n\n- 마트: 하나로마트 원덕농협임원점 (차량 10분)\n- 편의점: GS25 삼척장호항점 (도보 3~4분)",
+        "displayOrder": 1,
+        "images": [
+          {
+            "id": "01a1ed35-84e9-706f-b26e-c468f0163b37",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/2380838f-d5f0-4df1-8898-bc41e31286ae/main/1794981069335-ot9cwhz9pf.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a1ed35-84d9-7d9e-a364-a7c30831c921",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/2380838f-d5f0-4df1-8898-bc41e31286ae/main/1794981069241-ad08qbmzb1.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a1ed35-86d1-708d-97df-3c96e16bf215",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/2380838f-d5f0-4df1-8898-bc41e31286ae/main/1794981070011-mapwzl3nao.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a1ed35-8464-734e-87c1-16ec204bdde2",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/2380838f-d5f0-4df1-8898-bc41e31286ae/main/1794981068977-p87gtnw3mv.jpg",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a1ed35-8801-798e-91f3-7348849da26a",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/2380838f-d5f0-4df1-8898-bc41e31286ae/main/1794981070108-1b8fam6pj4.jpg",
+            "sortOrder": 4,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a1ed35-8821-751a-a549-68429188f360",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/2380838f-d5f0-4df1-8898-bc41e31286ae/main/1794981070112-neuyc5av68.jpg",
+            "sortOrder": 5,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a1ed35-84db-7e95-b494-2862e4a879bb",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/2380838f-d5f0-4df1-8898-bc41e31286ae/main/1794981069152-7pmbyqs9nz.webp",
+            "sortOrder": 6,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a1ed35-85b9-7e91-8310-b8f524b9f84b",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/2380838f-d5f0-4df1-8898-bc41e31286ae/main/1794981069338-085xxn94cs.webp",
+            "sortOrder": 7,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a1ed35-84ee-7ee3-863d-d094dad0588f",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/2380838f-d5f0-4df1-8898-bc41e31286ae/main/1794981069269-raw01bgvv7.webp",
+            "sortOrder": 8,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a1ed35-8891-7cec-9f04-49aa9b1e673f",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/2380838f-d5f0-4df1-8898-bc41e31286ae/main/1794981070176-z430m130o5.webp",
+            "sortOrder": 9,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a1ed35-872c-713b-a1f3-9d419369731c",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/2380838f-d5f0-4df1-8898-bc41e31286ae/main/1794981070158-3epx6zvqzq.webp",
+            "sortOrder": 10,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a1ed35-87ee-74bb-9880-1c5cd4c22caf",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/2380838f-d5f0-4df1-8898-bc41e31286ae/main/1794981070350-snnl6e15ml.webp",
+            "sortOrder": 11,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      }
+    ],
+    "refundPolicies": [
+      {
+        "refundProcessingDays": 10,
+        "refundRate": 100
+      },
+      {
+        "refundProcessingDays": 9,
+        "refundRate": 90
+      },
+      {
+        "refundProcessingDays": 8,
+        "refundRate": 80
+      },
+      {
+        "refundProcessingDays": 7,
+        "refundRate": 70
+      },
+      {
+        "refundProcessingDays": 6,
+        "refundRate": 60
+      },
+      {
+        "refundProcessingDays": 5,
+        "refundRate": 50
+      },
+      {
+        "refundProcessingDays": 4,
+        "refundRate": 40
+      },
+      {
+        "refundProcessingDays": 3,
+        "refundRate": 30
+      },
+      {
+        "refundProcessingDays": 2,
+        "refundRate": 20
+      },
+      {
+        "refundProcessingDays": 1,
+        "refundRate": 10
+      },
+      {
+        "refundProcessingDays": 0,
+        "refundRate": 0
+      }
+    ],
+    "refundSettings": {
+      "customerRefundNotice": "",
+      "immediateRefundEnabled": true,
+      "immediateRefundTimeLimit": "60",
+      "immediateRefundMinuteLimit": "10",
+      "sameDayReservationHourLimit": "0"
+    },
+    "images": [
+      {
+        "thumbnail": [
+          {
+            "id": "01a1cec5-aff5-7f51-9bf1-f49d6a6ce861",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/12/e7wkapBv1CXd.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ],
+        "exterior": [
+          {
+            "id": "01a1cec5-aff5-7ff6-8abe-f1adbe1636ae",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/12/hUHecTg6Y815.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a1cec5-aff6-7007-8095-c372c4a88fab",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/12/T8zJStqHNpUn.jpg",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a1cec5-aff6-702c-a36f-2142c4dbaac1",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/12/4EFJMQmHt78e.jpg",
+            "sortOrder": 4,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a1cec5-aff6-704b-b480-7351fcc852cd",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/12/5gN97nDvjTCU.jpg",
+            "sortOrder": 5,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a1cec5-aff6-7088-9101-4e2549f44f24",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/12/x7509hu3N6XU.jpg",
+            "sortOrder": 6,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a1cec5-aff6-70b5-a63b-331b0f2338cb",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/12/gnHLSl46BzIq.jpg",
+            "sortOrder": 7,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a1cec5-aff6-70c3-91cc-9b179257ffc5",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/12/9yCPASMOGQdw.jpg",
+            "sortOrder": 8,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a1cec5-aff6-70e7-aede-24a6f6b2c946",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/12/owE3bGkNrxgM.jpg",
+            "sortOrder": 9,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a1cec5-aff6-710d-a4c6-1af1eb6ee57b",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/12/9pmVlaPqZT8E.jpg",
+            "sortOrder": 10,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ],
+        "surrounding": [ ],
+        "commonArea": [ ]
+      }
+    ]
+  },
+  "rooms": [
+    {
+      "id": "5864db61-6e23-42d5-a6df-e9536900a9f4",
+      "name": "201호",
+      "description": "분리형, 거실1+침대룸(더블침대1)+주방1+화장실1\r\n7.40평\r\nTV,금연,침대방,인덕션,전자레인지,취사시설/도구,전기밥솥,치약,샴푸,린스,바디워시,드라이기,타월,냉장고,에어컨,와이파이",
+      "roomInfo": "",
+      "usageGuide": "객실분리형 : 침대룸1+거실 겸 주방+화장실1\r\n\r\n인원추가시 (1박기준/현장결제) \r\n36개월이상 1인당 : 20,000원(인당 침구 1채 포함)\r\n※ 최대인원 초과 입실불가\r\n※ 사전에 예약된 인원 외 입실불가",
+      "group": null,
+      "size": 24.46,
+      "baseOccupancy": 4,
+      "maxOccupancy": 8,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 1,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "수건",
+        "에어컨",
+        "TV",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전자레인지",
+        "침대방",
+        "금연",
+        "샴푸",
+        "린스",
+        "바디워시",
+        "무료 WiFi",
+        "인덕션",
+        "치약"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "분리형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "22:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "N"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a1d175-7ec4-7923-b199-b7bead671b91",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/AQS6iR98bn3Z.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a1d175-7ec4-79d3-ad60-f4d778879ed1",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/1HYWu2eP39Xc.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-7ec4-7a7a-8c40-7bbec84dc4c6",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/2PtwXjZIpmMV.jpg",
+              "sortOrder": 8,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-7ec4-7b09-ab4c-f129554e6d70",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/nxKWEC109Z73.jpg",
+              "sortOrder": 9,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-7ec4-7b8e-aa37-bc0981cbc5a6",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/L1TPV3cwOmap.jpg",
+              "sortOrder": 10,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-7ec4-7c14-965c-969a89ccbd2a",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/FgQ1ryGw7tcM.jpg",
+              "sortOrder": 11,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-7ec4-7c77-ac0a-1d18cd0497f4",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/KPsMSDjoNUcR.jpg",
+              "sortOrder": 12,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-7ec4-7cbe-b205-3b0354ee10bd",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/uQdLAV5ZY9Cs.jpg",
+              "sortOrder": 13,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-7ec4-7d16-b74e-75c4bcee0d24",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/APsCnbpRM0hu.jpg",
+              "sortOrder": 14,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-7ec4-7e59-8fc2-0f0bbfea5b62",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/B98a5xreflsF.jpg",
+              "sortOrder": 15,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-7ec4-7eaf-8d47-589412a73b6b",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/8reLZdsP6vnC.jpg",
+              "sortOrder": 16,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 1
+    },
+    {
+      "id": "6e86cce6-59cc-402d-b74e-ae5ca3ac94a2",
+      "name": "301호",
+      "description": "원룸형, 침대룸(더블침대1)+주방1+화장실1\r\n3.80평\r\nTV,취사시설/도구,금연,드라이기,바디워시,에어컨,전기밥솥,타월,전자레인지,인덕션,와이파이,샴푸,린스,냉장고,침대방,치약",
+      "roomInfo": "",
+      "usageGuide": "원룸형 : 침대룸+주방+화장실\r\n\r\n인원추가시 (1박기준/현장결제) \r\n36개월이상 1인당 : 20,000원(인당 침구 1채 포함)\r\n\r\n※ 최대인원 초과 입실불가\r\n※ 사전에 예약된 인원 외 입실불가",
+      "group": null,
+      "size": 12.56,
+      "baseOccupancy": 2,
+      "maxOccupancy": 2,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "수건",
+        "에어컨",
+        "TV",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전자레인지",
+        "침대방",
+        "금연",
+        "샴푸",
+        "린스",
+        "바디워시",
+        "무료 WiFi",
+        "인덕션",
+        "치약"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "22:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "N"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a1d175-820d-77de-b474-24a54960b222",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/yNRIS5i0D2aA.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a1d175-820d-7aed-875c-23a00eeb8826",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/b5OPc9oF1K4C.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-820d-7b5d-8c42-27ee68bb37ad",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/w3by2xonsSuc.jpg",
+              "sortOrder": 8,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-820d-7bad-a5d6-3f5408f38f61",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/SGJBQ0afR89b.jpg",
+              "sortOrder": 9,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-820d-7c97-a38e-b9df7c28befa",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/l6iyYmMztIoO.jpg",
+              "sortOrder": 10,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-820d-7d05-b461-7ccfa60d25ca",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/2NuneciMEUBZ.jpg",
+              "sortOrder": 11,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 2
+    },
+    {
+      "id": "52b5e71b-12df-462a-8d92-8cd073991648",
+      "name": "302호",
+      "description": "원룸형, 침대룸(더블침대1)+주방1+화장실1\r\n4.00평\r\nTV,취사시설/도구,금연,드라이기,바디워시,에어컨,전기밥솥,타월,전자레인지,인덕션,와이파이,샴푸,린스,냉장고,침대방,치약",
+      "roomInfo": "",
+      "usageGuide": "원룸형 : 침대룸+주방+화장실\r\n\r\n인원추가시 (1박기준/현장결제) \r\n36개월이상 1인당 : 20,000원(인당 침구 1채 포함)\r\n\r\n※ 최대인원 초과 입실불가\r\n※ 사전에 예약된 인원 외 입실불가",
+      "group": null,
+      "size": 13.22,
+      "baseOccupancy": 2,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "수건",
+        "에어컨",
+        "TV",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전자레인지",
+        "침대방",
+        "금연",
+        "샴푸",
+        "린스",
+        "바디워시",
+        "무료 WiFi",
+        "인덕션",
+        "치약"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "22:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "N"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a1d175-8302-7b76-8db0-24782a2f56e1",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/Kx9BcWT2XyFG.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a1d175-8302-7d21-88ac-565d5d30485d",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/YrFIHzQMTkcJ.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-8302-7e14-963d-7bbbfdca2d2d",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/FMY3cmx09Xsi.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-8302-7e62-9a84-4193e4f47e4b",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/u8apr0kKg243.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-8302-7eed-9ff8-c1f224a98f5e",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/f9tEvKerYmUq.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-8302-7f14-a262-af6ab38643c4",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/mLcCOrEjSu87.jpg",
+              "sortOrder": 8,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-8302-7f5d-9f69-81bf93057947",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/snN4tZx8TJzS.jpg",
+              "sortOrder": 9,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-8302-7f80-8f97-cac8dcf9157d",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/g6N8w4PLXpri.jpg",
+              "sortOrder": 10,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 3
+    },
+    {
+      "id": "0fda9a4c-0982-4283-b763-de264edcfc5c",
+      "name": "303호",
+      "description": "원룸형, 침대룸(더블침대1)+주방1+화장실1\r\n4.00평\r\nTV,취사시설/도구,금연,드라이기,바디워시,에어컨,전기밥솥,타월,전자레인지,인덕션,와이파이,샴푸,린스,냉장고,침대방,치약",
+      "roomInfo": "",
+      "usageGuide": "원룸형 : 침대룸+주방+화장실\r\n\r\n인원추가시 (1박기준/현장결제) \r\n36개월이상 1인당 : 20,000원(인당 침구 1채 포함)\r\n\r\n※ 최대인원 초과 입실불가\r\n※ 사전에 예약된 인원 외 입실불가",
+      "group": null,
+      "size": 13.22,
+      "baseOccupancy": 2,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "수건",
+        "에어컨",
+        "TV",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전자레인지",
+        "침대방",
+        "금연",
+        "샴푸",
+        "린스",
+        "바디워시",
+        "무료 WiFi",
+        "인덕션",
+        "치약"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "22:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "N"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a1d175-8525-7b6f-95bd-4fbcfafffde4",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/wCGNH6yPqAVb.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a1d175-8525-7cb1-ac47-cbfc5a70b0bc",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/9usrUIRK7yiS.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-8525-7da9-9ee7-63e074eb1571",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/E6bWjvZ2nSof.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-8525-7e62-aa76-09050c2acc8e",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/unDb81yHr9SU.jpg",
+              "sortOrder": 8,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-8525-7fe3-8648-60ec99cb94c5",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/cgqVLAYMxCuo.jpg",
+              "sortOrder": 9,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-8526-7127-b564-95e7b0fecb2e",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/sgkQJ1lWoOF2.jpg",
+              "sortOrder": 10,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-8526-7187-8fb5-23abb9eb5fc6",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/vKtzIm9UHSaT.jpg",
+              "sortOrder": 11,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-8526-7204-8f6f-84dfa4775cb1",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/koSbxji6Wzph.jpg",
+              "sortOrder": 12,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 4
+    },
+    {
+      "id": "c3a26802-7db1-42c6-979a-1fd3d366ca6b",
+      "name": "304호",
+      "description": "원룸형, 침대룸(더블침대1)+주방1+화장실1\r\n3.80평\r\nTV,취사시설/도구,금연,드라이기,바디워시,에어컨,전기밥솥,타월,전자레인지,인덕션,와이파이,샴푸,린스,냉장고,침대방,치약",
+      "roomInfo": "",
+      "usageGuide": "원룸형 : 침대룸+주방+화장실\r\n\r\n인원추가시 (1박기준/현장결제) \r\n36개월이상 1인당 : 20,000원(인당 침구 1채 포함)\r\n\r\n※ 최대인원 초과 입실불가\r\n※ 사전에 예약된 인원 외 입실불가",
+      "group": null,
+      "size": 12.56,
+      "baseOccupancy": 2,
+      "maxOccupancy": 2,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "수건",
+        "에어컨",
+        "TV",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전자레인지",
+        "침대방",
+        "금연",
+        "샴푸",
+        "린스",
+        "바디워시",
+        "무료 WiFi",
+        "인덕션",
+        "치약"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "22:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "N"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a1d175-83ab-7731-9882-dc487feb4688",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/o9hQyRN3vnTj.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a1d175-83ab-77ab-92a2-09fac40c6c40",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/oVyX5AkcuKDB.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-83ab-77d0-8802-daef6ad50302",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/2ojUBtWqFdvR.jpg",
+              "sortOrder": 8,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-83ab-78f2-9e4d-491623386b25",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/H7rDSxJqMY3f.jpg",
+              "sortOrder": 9,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-83ab-7988-ae00-40d1548b4158",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/k4hbSqK0wluU.jpg",
+              "sortOrder": 10,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-83ab-79d1-a7fd-c963e4502330",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/tDns3GXW7o0L.jpg",
+              "sortOrder": 11,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-83ab-7a5b-afb5-4cedfea4ff57",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/6lWimYoBukjC.jpg",
+              "sortOrder": 12,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-83ab-7a97-bc83-3c40f71261a5",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/v8gjCKVyT5eE.jpg",
+              "sortOrder": 13,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-83ab-7b3d-a049-9e7db1c266b1",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/RM40CEPDbq35.jpg",
+              "sortOrder": 14,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 5
+    },
+    {
+      "id": "7b3e9353-72c1-424f-bfdd-771b30c5232d",
+      "name": "401호",
+      "description": "원룸형, 침대룸(더블침대1)+주방1+화장실1\r\n3.80평\r\nTV,취사시설/도구,금연,드라이기,바디워시,에어컨,전기밥솥,타월,전자레인지,인덕션,와이파이,샴푸,린스,냉장고,침대방,치약",
+      "roomInfo": "",
+      "usageGuide": "원룸형 : 침대룸+주방+화장실\r\n\r\n인원추가시 (1박기준/현장결제) \r\n36개월이상 1인당 : 20,000원(인당 침구 1채 포함)\r\n\r\n※ 최대인원 초과 입실불가\r\n※ 사전에 예약된 인원 외 입실불가",
+      "group": null,
+      "size": 12.56,
+      "baseOccupancy": 2,
+      "maxOccupancy": 2,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "수건",
+        "에어컨",
+        "TV",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전자레인지",
+        "침대방",
+        "금연",
+        "샴푸",
+        "린스",
+        "바디워시",
+        "무료 WiFi",
+        "인덕션",
+        "치약"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "22:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "N"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a1d175-85ea-7d67-ab99-697ae69dea5d",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/wQ2CoB07aW6g.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a1d175-85ea-7ec7-b6b2-7f2030aa2222",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/ZkgArXjm2etG.jpg",
+              "sortOrder": 8,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-85ea-7fa7-b83f-d9fa55908135",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/FJYRKA6b1guw.jpg",
+              "sortOrder": 9,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-85eb-70ed-b330-f4744faa457b",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/Vu83gaCLQKRb.jpg",
+              "sortOrder": 10,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-85eb-7156-8b1a-6670367c8cfe",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/BMHc42FyWwlm.jpg",
+              "sortOrder": 11,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-85eb-71a2-baf6-9dfa74363ff1",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/4zmH8Sp9nYQy.jpg",
+              "sortOrder": 12,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-85eb-71f4-9ec1-7a556ebd6df3",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/soq93XtPpHNV.jpg",
+              "sortOrder": 13,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-85eb-7248-9f0f-08e5353a5a27",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/m6phnI8d5tNT.jpg",
+              "sortOrder": 14,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-85eb-72d9-b789-5ed32b2ef9d9",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/i8zY5nguW0mT.jpg",
+              "sortOrder": 15,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 6
+    },
+    {
+      "id": "c9f9ecc9-5fca-4d61-a316-79b768959d4a",
+      "name": "402호",
+      "description": "원룸형, 침대룸(더블침대1)+주방1+화장실1\r\n4.00평\r\nTV,취사시설/도구,금연,드라이기,바디워시,에어컨,전기밥솥,타월,전자레인지,인덕션,와이파이,샴푸,린스,냉장고,침대방,치약",
+      "roomInfo": "",
+      "usageGuide": "원룸형 : 침대룸+주방+화장실\r\n\r\n인원추가시 (1박기준/현장결제) \r\n36개월이상 1인당 : 20,000원(인당 침구 1채 포함)\r\n\r\n※ 최대인원 초과 입실불가\r\n※ 사전에 예약된 인원 외 입실불가",
+      "group": null,
+      "size": 13.22,
+      "baseOccupancy": 2,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "수건",
+        "에어컨",
+        "TV",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전자레인지",
+        "침대방",
+        "금연",
+        "샴푸",
+        "린스",
+        "바디워시",
+        "무료 WiFi",
+        "인덕션",
+        "치약"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "22:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "N"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a1d175-866b-7151-ae9b-11b3b9dc883a",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/nDyPQ1O8aHwZ.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a1d175-866b-71a4-951c-02ec4334928e",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/oqyP0EthXMe9.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-866b-72df-a286-078d8968b3c2",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/3qRSLBzrIncy.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-866b-7341-8eb5-e44c6cba40cd",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/nyXvq4bgs8R2.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-866b-73dc-84b1-25246f120d7a",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/I8NEa27e6G4Z.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-866b-74d3-b7f1-092df31fa2b0",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/0AXuCqOgfp1z.jpg",
+              "sortOrder": 8,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-866b-7528-b207-70727974b5ce",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/m6bjVFfsu3dK.jpg",
+              "sortOrder": 9,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-866b-7575-8a5c-5cdb375456a1",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/enX2mLDuhM9g.jpg",
+              "sortOrder": 10,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 7
+    },
+    {
+      "id": "f37df1e2-66f0-414c-8430-401ed805dcd3",
+      "name": "403호",
+      "description": "원룸형, 침대룸(더블침대1)+주방1+화장실1\r\n4.00평\r\nTV,취사시설/도구,금연,드라이기,바디워시,에어컨,전기밥솥,타월,전자레인지,인덕션,와이파이,샴푸,린스,냉장고,침대방,치약",
+      "roomInfo": "",
+      "usageGuide": "원룸형 : 침대룸+주방+화장실\r\n\r\n인원추가시 (1박기준/현장결제) \r\n36개월이상 1인당 : 20,000원(인당 침구 1채 포함)\r\n\r\n※ 최대인원 초과 입실불가\r\n※ 사전에 예약된 인원 외 입실불가",
+      "group": null,
+      "size": 13.22,
+      "baseOccupancy": 2,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "수건",
+        "에어컨",
+        "TV",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전자레인지",
+        "침대방",
+        "금연",
+        "샴푸",
+        "린스",
+        "바디워시",
+        "무료 WiFi",
+        "인덕션",
+        "치약"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "22:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "N"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a1d175-8115-7713-9735-737213a3c28b",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/jzMSaIyU6mbi.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a1d175-8115-79ec-af66-060341f2ff5d",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/jvsqioUwV0Fl.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-8115-7d92-aa47-97318490ab4d",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/eyrvaJSEDgp9.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-8116-7643-a85c-3b30f7a504c5",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/mj8z3TQF0bkr.jpg",
+              "sortOrder": 8,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-8116-76ea-b182-7ea67db50772",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/x0WRtTQ6wOAV.jpg",
+              "sortOrder": 9,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-8116-7881-92cb-e05d2fc99ef0",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/fpZ37b4dJCEw.jpg",
+              "sortOrder": 10,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-8116-7967-9b5a-f92591902846",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/0MeyWoQUhBGj.jpg",
+              "sortOrder": 11,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-8116-7a3c-a703-1880ddac5a20",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/mCrYdVwOqtpi.jpg",
+              "sortOrder": 12,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-8116-7ac0-9c4a-645b67faac20",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/5tAizPlOuHU2.jpg",
+              "sortOrder": 13,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 8
+    },
+    {
+      "id": "88d1ac9b-2388-4144-8b23-773594fdf859",
+      "name": "404호",
+      "description": "원룸형, 침대룸(더블침대1)+주방1+화장실1\r\n3.80평\r\nTV,취사시설/도구,금연,드라이기,바디워시,에어컨,전기밥솥,타월,전자레인지,인덕션,와이파이,샴푸,린스,냉장고,침대방,치약",
+      "roomInfo": "",
+      "usageGuide": "원룸형 : 침대룸+주방+화장실\r\n\r\n인원추가시 (1박기준/현장결제) \r\n36개월이상 1인당 : 20,000원(인당 침구 1채 포함)\r\n\r\n※ 최대인원 초과 입실불가\r\n※ 사전에 예약된 인원 외 입실불가",
+      "group": null,
+      "size": 12.56,
+      "baseOccupancy": 2,
+      "maxOccupancy": 2,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "수건",
+        "에어컨",
+        "TV",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전자레인지",
+        "침대방",
+        "금연",
+        "샴푸",
+        "린스",
+        "바디워시",
+        "무료 WiFi",
+        "인덕션",
+        "치약"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "22:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "N"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a1d175-7fa5-758f-a6b0-2ac86c561c28",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/SBEi8Ohfmox4.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a1d175-7fa5-784b-86ac-6e1d5034fb0a",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/s39SKoJ5Q2cY.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-7fa5-7ed7-a0d4-ccdb31fe2103",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/06yTUFdmvhil.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-7fa6-72fe-806a-d9165f9434af",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/EwiK5mPeBqoM.jpg",
+              "sortOrder": 8,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-7fa6-73d6-9b3d-1a94cb234654",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/AYS8NyQFi1jL.jpg",
+              "sortOrder": 9,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-7fa6-7522-b8c4-e2ba656175c4",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/frmDeBHvTl3o.jpg",
+              "sortOrder": 10,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-7fa6-757b-bb0e-42ba31d7ed83",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/wA17VxmfqZCP.jpg",
+              "sortOrder": 11,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-7fa6-75fe-a02e-e222417d04e6",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/vlkK9hbeXIG3.jpg",
+              "sortOrder": 12,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-7fa6-7663-88b9-4b6c1977f2ef",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/henTOH5YmPM7.jpg",
+              "sortOrder": 13,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a1d175-7fa6-76ba-a039-efb46e2cfc81",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/11/12/1zTo8VIGgFS4.jpg",
+              "sortOrder": 14,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 9
+    }
+  ],
+  "homepage": {
+    "id": "01a1ed35-8c36-7aa0-acd6-46498496ca37",
+    "domain": "xn--9w3b11oivfeta.kr",
+    "templateType": "trip_g",
+    "images": [
+      {
+        "logo": [
+          {
+            "id": "01a1ed35-d6fd-7a15-b5e5-10fc30e8227e",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/logo/1794981072274-6x99viw45s.png",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      }
+    ],
+    "seo": {
+      "title": "삼척 케이비치 펜션",
+      "description": "가족,커플과 함께 보낼 수 있는 쾌적한 객실을 보유하며, 강원도 푸른 바닷가 용화해변,장호항 차량 5분거리에 있습니다.",
+      "keywords": "삼척펜션,삼척바베큐펜션,강원도펜션,강원도바베큐펜션,강원펜션,강원바베큐펜션",
+      "naverSiteVerification": "f52a8f6d345fdaa21caa89edf2435e78a3493cc2",
+      "googleSiteVerification": "weefs4ydFsluPsts-I2teBb6cd7rThgKS1UMu1YWwFQ"
+    },
+    "socialLinks": {
+      "facebook": null,
+      "instagram": null,
+      "blog": null,
+      "youtube": null
+    },
+    "customFields": {
+      "pages": {
+        "index": {
+          "sections": [
+            {
+              "hero": {
+                "title": "K BEACH PENSION",
+                "images": [
+                  {
+                    "id": "01a1ed35-d72e-7f3e-8ff1-f9c006c7cfc4",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/index_hero/1794981072296-n9wcwlwlyq.jpg",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a1ed35-d6fd-749b-800e-150d4171a86a",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/index_hero/1794981072583-zj1a2bvfh6.jpg",
+                    "sortOrder": 1,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a1ed35-d701-75c1-9305-3a58f3b6323c",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/index_hero/1794981072414-9s9r9u2xy4.jpg",
+                    "sortOrder": 2,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a1ed35-d719-788c-9c1b-4c493cf5e48b",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/index_hero/1794981072336-nq8cl7r42v.jpg",
+                    "sortOrder": 3,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a1ed35-d733-7b49-9cb4-1186f742e21c",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/index_hero/1794981072450-dwo294iree.jpg",
+                    "sortOrder": 4,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a1ed35-d728-75ab-9295-bb421338cc31",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/index_hero/1794981072831-ce52443q0t.jpg",
+                    "sortOrder": 5,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a1ed35-d729-7d67-8f9d-4fb904889039",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/index_hero/1794981073041-i8quqlxfjh.jpg",
+                    "sortOrder": 6,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a1ed35-d72d-724f-a97f-6779f31b5795",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/index_hero/1794981073136-h4bv2va5ea.jpg",
+                    "sortOrder": 7,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a1ed35-d741-7fe4-afff-baeb5ae840c1",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/index_hero/1794981073134-nybeno6sxh.jpg",
+                    "sortOrder": 8,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a1ed35-d751-7ef3-9f96-2f29d5266323",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/index_hero/1794981073199-7b74pak745.jpg",
+                    "sortOrder": 9,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
+                "videos": [ ],
+                "mediaType": "image",
+                "description": "당신의 편안한 휴식처가 되어줄 삼척 케이비치 펜션"
+              },
+              "closing": {
+                "title": "아름다운 자연을 고스란히 느낄 수 있는 이곳에서\n특별한 하루를 만들어보세요.",
+                "images": [
+                  {
+                    "id": "01a1ed35-d752-74c8-9a69-c834f84e8383",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/index_closing/1794981073727-qyxg1xll21.jpg",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
+                "videos": [ ],
+                "mediaType": "image",
+                "description": "Stay with your beloved companion In a clean, cozy cabin.\nEnjoy a happy moment with your companion"
+              },
+              "essence": {
+                "title": "",
+                "images": [ ],
+                "videos": [ ],
+                "mediaType": "image",
+                "description": ""
+              },
+              "gallery": {
+                "title": "K Beach Pension",
+                "images": [
+                  {
+                    "id": "01a1ed35-d753-7b57-82fb-dfc609fd1813",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/index_gallery/1794981073555-3wj3jezlzv.jpg",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
+                "videos": [ ],
+                "mediaType": "image",
+                "description": "맑은 공기를 느낄 수 있는\n삼척 케이비치 펜션에 오신 것을 환영합니다."
+              },
+              "signature": {
+                "title": "",
+                "images": [ ],
+                "videos": [ ],
+                "mediaType": "image",
+                "description": ""
+              }
+            }
+          ]
+        },
+        "directions": {
+          "sections": [
+            {
+              "hero": {
+                "title": "",
+                "images": [
+                  {
+                    "id": "01a1ed35-d7f5-7d5e-87b3-7df9a881f9c0",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/directions_hero/1794981076169-5wmoth34s6.jpg",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
+                "description": ""
+              },
+              "notice": {
+                "title": "[자가용 이용시]",
+                "description": "· 네비게이션에 주소를 검색해주세요.\n지번 주소 : 강원 삼척시 근덕면 장호리 413-49\n도로명 주소 : 강원 삼척시 근덕면 장호길 30"
+              }
+            }
+          ]
+        },
+        "main": {
+          "sections": [
+            {
+              "hero": {
+                "title": "펜션 인사말",
+                "images": [
+                  {
+                    "id": "01a1ed35-d754-7112-b8e6-bf2e95e7fd86",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/main_hero/1794981073638-cdzhi5j2id.jpg",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a1ed35-d75f-7d20-b63b-21e6bb9146e2",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/main_hero/1794981073802-mvfvqqn5e0.jpg",
+                    "sortOrder": 1,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a1ed35-d76a-74c9-9bcf-7ad8a9e4eb82",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/main_hero/1794981073996-jfvu5acymy.jpg",
+                    "sortOrder": 2,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a1ed35-d77a-7f50-a19f-ad0dcec406da",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/main_hero/1794981074110-kmqr0hck51.jpg",
+                    "sortOrder": 3,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a1ed35-d77a-7beb-a990-fdb66d49afeb",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/main_hero/1794981074329-g8qe5lxxvd.jpg",
+                    "sortOrder": 4,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a1ed35-d77e-7cf0-8752-8e61833253d1",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/main_hero/1794981074470-8q9urcgtkr.jpg",
+                    "sortOrder": 5,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a1ed35-d77b-758d-999b-f529240a3951",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/main_hero/1794981074398-w4vvjv3fi2.jpg",
+                    "sortOrder": 6,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a1ed35-d78b-7e39-bb5a-d2c5ea3a5794",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/main_hero/1794981074536-r7w67r38wd.jpg",
+                    "sortOrder": 7,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a1ed35-d792-79a7-8769-ab2ac7fe36d1",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/main_hero/1794981074760-ombt2fb726.jpg",
+                    "sortOrder": 8,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a1ed35-d7a6-7292-8b92-e98204867fc4",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/main_hero/1794981074852-zfk0qtx59i.jpg",
+                    "sortOrder": 9,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a1ed35-d7a5-783f-a197-aae1de4f8c4f",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/main_hero/1794981075074-yg7h90x5mg.jpg",
+                    "sortOrder": 10,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
+                "description": "삼척 케이비치 펜션 - 펜션소개"
+              },
+              "about": [
+                {
+                  "title": "Greetings",
+                  "images": [
+                    {
+                      "id": "01a1ed35-d7a5-710e-b0a1-d1173ba8ce41",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/main_about/1794981075064-4xm4jbod9z.jpg",
+                      "sortOrder": 0,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "c33dcc02-6461-409d-9acf-ab153b0b14f1"
+                    },
+                    {
+                      "id": "01a1ed35-d7a5-7940-9549-359a3dfc4dc6",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/main_about/1794981075225-6w8y2w0i7m.jpg",
+                      "sortOrder": 1,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "c33dcc02-6461-409d-9acf-ab153b0b14f1"
+                    },
+                    {
+                      "id": "01a1ed35-d7be-75c5-aa6e-60b1278198c7",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/main_about/1794981075201-l1avg2a7hp.jpg",
+                      "sortOrder": 2,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "c33dcc02-6461-409d-9acf-ab153b0b14f1"
+                    },
+                    {
+                      "id": "01a1ed35-d7b9-784a-8c79-330ebe0ff6f7",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/main_about/1794981075342-lu6sspegw9.jpg",
+                      "sortOrder": 3,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "c33dcc02-6461-409d-9acf-ab153b0b14f1"
+                    }
+                  ],
+                  "blockId": "c33dcc02-6461-409d-9acf-ab153b0b14f1",
+                  "description": "잔잔한 파도소리가 들려오는\n삼척 케이비치 펜션에 오신 것을 환영합니다.\n\n깔끔한 객실과 공용 바베큐장,\n차량 3분 거리의 용화해수욕장과 레일바이크까지!\n\n지친 일상의 힐링이 되어줄 삼척여행,\n삼척 케이비치 펜션과 함께 하세요.\n\n언제나 최선을 다하겠습니다."
+                },
+                {
+                  "title": "Landscape",
+                  "images": [
+                    {
+                      "id": "01a1ed35-d7cd-7826-91c0-e6b06c95c189",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/main_about/1794981075498-gqvhmk9a0z.jpg",
+                      "sortOrder": 4,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "7fae83d0-bb64-4fe8-bb7d-193d65025421"
+                    },
+                    {
+                      "id": "01a1ed35-d7d3-784c-b75a-12a4743d8e53",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/main_about/1794981075778-x882nje3jz.jpg",
+                      "sortOrder": 5,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "7fae83d0-bb64-4fe8-bb7d-193d65025421"
+                    },
+                    {
+                      "id": "01a1ed35-d7d3-77dd-a749-4d7e72edbaea",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/main_about/1794981075842-yo3q58d544.jpg",
+                      "sortOrder": 6,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "7fae83d0-bb64-4fe8-bb7d-193d65025421"
+                    },
+                    {
+                      "id": "01a1ed35-d7d3-7e8a-9ac2-c916bdc9a197",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/main_about/1794981075938-aky5y26br6.jpg",
+                      "sortOrder": 7,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "7fae83d0-bb64-4fe8-bb7d-193d65025421"
+                    },
+                    {
+                      "id": "01a1ed35-d7e6-7ea9-82f8-eee18699029d",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/main_about/1794981075957-ydht50r3x9.jpg",
+                      "sortOrder": 8,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "7fae83d0-bb64-4fe8-bb7d-193d65025421"
+                    }
+                  ],
+                  "blockId": "7fae83d0-bb64-4fe8-bb7d-193d65025421",
+                  "description": "아름다운 자연이 함께하는\n삼척 케이비치 펜션을 미리 만나보세요."
+                }
+              ]
+            }
+          ]
+        },
+        "room": [
+          {
+            "id": "5864db61-6e23-42d5-a6df-e9536900a9f4",
+            "sections": [
+              {
+                "hero": {
+                  "title": "",
+                  "images": [ ],
+                  "description": ""
+                },
+                "gallery": {
+                  "title": "",
+                  "images": [ ],
+                  "description": ""
+                }
+              }
+            ]
+          },
+          {
+            "id": "6e86cce6-59cc-402d-b74e-ae5ca3ac94a2",
+            "sections": [
+              {
+                "hero": {
+                  "title": "",
+                  "images": [ ],
+                  "description": ""
+                },
+                "gallery": {
+                  "title": "",
+                  "images": [ ],
+                  "description": ""
+                }
+              }
+            ]
+          },
+          {
+            "id": "52b5e71b-12df-462a-8d92-8cd073991648",
+            "sections": [
+              {
+                "hero": {
+                  "title": "",
+                  "images": [ ],
+                  "description": ""
+                },
+                "gallery": {
+                  "title": "",
+                  "images": [ ],
+                  "description": ""
+                }
+              }
+            ]
+          },
+          {
+            "id": "0fda9a4c-0982-4283-b763-de264edcfc5c",
+            "sections": [
+              {
+                "hero": {
+                  "title": "",
+                  "images": [ ],
+                  "description": ""
+                },
+                "gallery": {
+                  "title": "",
+                  "images": [ ],
+                  "description": ""
+                }
+              }
+            ]
+          },
+          {
+            "id": "c3a26802-7db1-42c6-979a-1fd3d366ca6b",
+            "sections": [
+              {
+                "hero": {
+                  "title": "",
+                  "images": [ ],
+                  "description": ""
+                },
+                "gallery": {
+                  "title": "",
+                  "images": [ ],
+                  "description": ""
+                }
+              }
+            ]
+          },
+          {
+            "id": "7b3e9353-72c1-424f-bfdd-771b30c5232d",
+            "sections": [
+              {
+                "hero": {
+                  "title": "",
+                  "images": [ ],
+                  "description": ""
+                },
+                "gallery": {
+                  "title": "",
+                  "images": [ ],
+                  "description": ""
+                }
+              }
+            ]
+          },
+          {
+            "id": "c9f9ecc9-5fca-4d61-a316-79b768959d4a",
+            "sections": [
+              {
+                "hero": {
+                  "title": "",
+                  "images": [ ],
+                  "description": ""
+                },
+                "gallery": {
+                  "title": "",
+                  "images": [ ],
+                  "description": ""
+                }
+              }
+            ]
+          },
+          {
+            "id": "f37df1e2-66f0-414c-8430-401ed805dcd3",
+            "sections": [
+              {
+                "hero": {
+                  "title": "",
+                  "images": [ ],
+                  "description": ""
+                },
+                "gallery": {
+                  "title": "",
+                  "images": [ ],
+                  "description": ""
+                }
+              }
+            ]
+          },
+          {
+            "id": "88d1ac9b-2388-4144-8b23-773594fdf859",
+            "sections": [
+              {
+                "hero": {
+                  "title": "",
+                  "images": [ ],
+                  "description": ""
+                },
+                "gallery": {
+                  "title": "",
+                  "images": [ ],
+                  "description": ""
+                }
+              }
+            ]
+          }
+        ],
+        "facility": [ ],
+        "reservation": {
+          "sections": [
+            {
+              "hero": {
+                "title": "",
+                "images": [
+                  {
+                    "id": "01a1ed35-d7e7-7cd3-9e2c-99e2d9efb5ba",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/reservation_hero/1794981076019-66zq8vzvuk.jpg",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
+                "description": ""
+              },
+              "about": {
+                "title": "",
+                "images": [ ],
+                "description": ""
+              }
+            }
+          ]
+        },
+        "nearbyAttractions": {
+          "sections": [
+            {
+              "hero": {
+                "title": "주변 여행지",
+                "images": [
+                  {
+                    "id": "01a1ed35-d7fd-704c-8349-8a5394adef72",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/nearby_attractions_hero/1794981076252-saj7hmfhie.webp",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
+                "description": "삼척 케이비치 펜션 - 관광안내"
+              },
+              "about": [
+                {
+                  "title": "해상케이블카",
+                  "images": [
+                    {
+                      "id": "01a1ed35-d801-7237-8fad-6eff95143318",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/nearby_attractions_about/1794981076523-7cg8eiuci7.webp",
+                      "sortOrder": 0,
+                      "description": "펜션에서 약 1.1km, 차량 약 2분 거리",
+                      "isSelected": true,
+                      "blockId": "20bfdbb7-476a-4aa1-a2f5-f90f33c7bde4"
+                    }
+                  ],
+                  "blockId": "20bfdbb7-476a-4aa1-a2f5-f90f33c7bde4",
+                  "description": "동해안에서 아름답기로 소문난 용화-장호해변을 한눈에 내려다 볼 수 있는 케이블카이다. 케이블카에 오르면 에메랄드 빛 바다, 기암괴석이 조화를 이루어 아름다운 광경이 펼쳐진다. 용화, 장호 두 곳 모두 해안가로 이어지는 산책로가 있어 하늘에서 보던 바다를 눈 앞에서 가까이 볼 수 있는 기회가 제공된다.\n자료출처 : 대한민국 구석구석(http://korean.visitkorea.or.kr)"
+                },
+                {
+                  "title": "해양레일바이크 (용화정거장)",
+                  "images": [
+                    {
+                      "id": "01a1ed35-d7fe-7a7c-8b23-e2573201d26d",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/nearby_attractions_about/1794981076541-z0o6ccngiz.webp",
+                      "sortOrder": 1,
+                      "description": "펜션에서 약 1.3km, 차량 약 3분 거리",
+                      "isSelected": true,
+                      "blockId": "85f29b47-0779-4829-9957-c7a66f1ea64f"
+                    }
+                  ],
+                  "blockId": "85f29b47-0779-4829-9957-c7a66f1ea64f",
+                  "description": "우리나라의 특성상 4계절 모두 바다가 보이는 아름다운 가지각색의 경관을 가족, 연인, 친구와 함께 다 같이 즐길 수 있다. 다른 어떤 레일바이크보다 안전성과 편안함이 강조되어 아이들과 함께 안전하게 동승할 수 있으며 2개의 정거장(궁촌정거장, 용화정거장)과 전망대가 있는 휴게소, 해양도시만이 가지고 있는 해양터널을이 있다.\n자료출처 : 대한민국 구석구석(http://korean.visitkorea.or.kr)"
+                },
+                {
+                  "title": "용화해변",
+                  "images": [
+                    {
+                      "id": "01a1ed35-d80c-7250-b8c7-e2255c948e19",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/nearby_attractions_about/1794981076572-l7xqcho0cg.webp",
+                      "sortOrder": 2,
+                      "description": "펜션에서 약 1.5km, 차량 약 3분 거리",
+                      "isSelected": true,
+                      "blockId": "bc14bba1-0604-4eed-a765-2a09cb601e32"
+                    }
+                  ],
+                  "blockId": "bc14bba1-0604-4eed-a765-2a09cb601e32",
+                  "description": "용화해변 옆으로는 용화천이 흐르고 뒤편으로는 송림이 우거져 있다. 또한, 반달형의 아름다운 해안선은 좌우에 펼쳐진 기암괴석과 함께 장관을 이루고 있다. 개장기간에는 주변에 각종 편의시설과 민박, 횟집들이 많이 모여있어 이용하기에 편리하다.\n자료출처 : 대한민국 구석구석(http://korean.visitkorea.or.kr)"
+                },
+                {
+                  "title": "장호어촌체험마을",
+                  "images": [
+                    {
+                      "id": "01a1ed35-d80c-7371-8d7d-7769cc75e76a",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/nearby_attractions_about/1794981076689-n5o84fdrev.webp",
+                      "sortOrder": 3,
+                      "description": "펜션에서 약 0.7km, 차량 약 3분 거리",
+                      "isSelected": true,
+                      "blockId": "93bcdc50-1950-4151-a7cc-6f045a9acf5e"
+                    }
+                  ],
+                  "blockId": "93bcdc50-1950-4151-a7cc-6f045a9acf5e",
+                  "description": "해돋이가 일품인 곳으로도 이름난 장호항은 해안 절개지 바다가 어우러져 수려한 자연 경관과 화려한 해안선을 보유하고 있다. 특히 장호항은 2001년도 해양수산부가 지정한 ''어촌체험관광마을''로 지정되어 다양한 어촌 체험을 할 수 있고 청정해역에서 갓잡은 싱싱한 횟감을 즐길 수도 있다.\n자료출처 : 대한민국 구석구석(http://korean.visitkorea.or.kr)"
+                },
+                {
+                  "title": "장호항",
+                  "images": [
+                    {
+                      "id": "01a1ed35-d81d-7f45-8f59-ae2a3635c479",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/nearby_attractions_about/1794981076705-3spopf859d.webp",
+                      "sortOrder": 4,
+                      "description": "펜션에서 약 2.6km, 차량 약 5분 거리",
+                      "isSelected": true,
+                      "blockId": "67a3e153-77e6-4c8f-b0bb-fec5afee3332"
+                    }
+                  ],
+                  "blockId": "67a3e153-77e6-4c8f-b0bb-fec5afee3332",
+                  "description": "장호항은 고기잡이배가 드나드는 항구지만, 지금은 어촌체험마을로 더 유명하다. 2001년 어촌체험마을로 선정되고 나서 전통 어업 체험 프로그램을 운영하다가, 2008년 무렵 투명카누와 스노클링 체험을 도입하며 호응을 얻기 시작했다. 맑고 깨끗한 바다와 투명카누, 스노클링 체험이 딱 맞아떨어지는 조합이었다. 이국적인 풍경과 체험이 입소문을 타고 큰 인기를 얻었다.\n자료출처 : 대한민국 구석구석(http://korean.visitkorea.or.kr)"
+                },
+                {
+                  "title": "죽서루",
+                  "images": [
+                    {
+                      "id": "01a1ed35-d825-7152-b3d5-9bbe99da20a0",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/nearby_attractions_about/1794981076728-pmvqc3fo29.webp",
+                      "sortOrder": 5,
+                      "description": "펜션에서 26km, 차량으로 약 27분",
+                      "isSelected": true,
+                      "blockId": "a3311aa6-3987-4dae-9bfa-f27f16af8296"
+                    }
+                  ],
+                  "blockId": "a3311aa6-3987-4dae-9bfa-f27f16af8296",
+                  "description": "오십천 절벽 위에 자리한 죽서루(보물)는 우리나라 대표누각이다.조선태종 3년(1403)에 삼척부사 김효손이 옛 터에 중창하였으며, 이후 오늘에 이르기까지 수 십 차례에 걸쳐 중수되거나 단청되었으며 증축되었다. 죽서루는 그 하층이 17개의 기둥으로 구성되어 있는데 그 중 9개는 자연석에 세웠으며, 8개는 석초(石礎)위에 건립하였다는 건축사적 특징 및 아름다움이 있으며, 그 상층에는 20개의 기둥에 팔작지붕이다.\n자료출처 : 대한민국 구석구석(http://korean.visitkorea.or.kr)"
+                },
+                {
+                  "title": "삼척해변",
+                  "images": [
+                    {
+                      "id": "01a1ed35-d82b-70f0-a227-282f7fae1a7d",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/nearby_attractions_about/1794981076893-rt39yq1k3d.webp",
+                      "sortOrder": 6,
+                      "description": "펜션에서 약 28.9km, 차량 약 35분 거리",
+                      "isSelected": true,
+                      "blockId": "171a6239-7db8-4c95-9424-4438c5c3f3fe"
+                    }
+                  ],
+                  "blockId": "171a6239-7db8-4c95-9424-4438c5c3f3fe",
+                  "description": "삼척해변은 연장 1.2km, 폭 100m의 넓은 백사장을 보유한 관내 최대의 해변이다. 울창한 송림, 깨끗한 백사장과 수심이 얕아서 남녀노소 모두가 수영을 즐길 수 있고, 각종 부대시설 및 편의시설이 비교적 잘 갖춰져 있다. 또한, 해수사우나 및 근린시설이 완비되어 있으며, 매년 50여만 명이 웅집하는 대규모 피서지로 \" 맨손넙치잡기대회\" 등 다양한 이벤트가 개최되어 관광객들로부터 많은 인기를 끌고 있다.\n자료출처 : 대한민국 구석구석(http://korean.visitkorea.or.kr)"
+                },
+                {
+                  "title": "삼척미로정원",
+                  "images": [
+                    {
+                      "id": "01a1ed35-d825-7dcb-b70d-85dae3f423cc",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/nearby_attractions_about/1794981076952-wvwwic76yh.webp",
+                      "sortOrder": 7,
+                      "description": "펜션에서 약 38.5km, 차량 약 42분 거리",
+                      "isSelected": true,
+                      "blockId": "7a14def1-31f5-4056-a90e-d30978e5b527"
+                    }
+                  ],
+                  "blockId": "7a14def1-31f5-4056-a90e-d30978e5b527",
+                  "description": "삼척미로정원은 삼척 시내에서 출발해 내륙 쪽으로 13~14km 거리에 있다. 가는 길부터 ‘바다의 삼척’을 슬며시 지운다. 강원남부로를 따라가다 사둔교를 건너기 전에 오른쪽으로 틀면 내미로리 방면이다. 산세가 좀 더 깊어진다. 설패산과 독봉산 사이로 사방이 신록이다. 오십천 줄기도 나란하다. 산 내음이 코끝을 간질인다. 초록빛이 시원하다.\n자료출처 : 대한민국 구석구석(http://korean.visitkorea.or.kr)"
+                }
+              ],
+              "enabled": true
+            }
+          ]
+        },
+        "layoutMap": {
+          "sections": [
+            {
+              "hero": {
+                "title": "Room Preview",
+                "images": [
+                  {
+                    "id": "01a1ed35-d836-74d9-84da-600e0a4ed867",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/layout_map_hero/1794981077091-vhjhk21x0r.jpg",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
+                "description": "객실미리보기"
+              },
+              "about": {
+                "title": "Room's Layout",
+                "images": [
+                  {
+                    "id": "01a1ed35-d831-76cc-8531-e0a844b48809",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/layout_map_about/1794981077228-dmlg0tiy4o.jpg",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
+                "description": "삼척 케이비치 펜션 배치도"
+              },
+              "enabled": true
+            }
+          ]
+        },
+        "landing": {
+          "sections": [ ]
+        }
+      },
+      "popup": {
+        "popups": [ ]
+      },
+      "theme": {
+        "font": {
+          "koMain": null,
+          "koSub": null,
+          "enMain": null
+        },
+        "color": {
+          "primary": "#FFFFFF",
+          "secondary": "#6E888C"
+        }
+      },
+      "property": {
+        "name": "삼척 케이비치 펜션",
+        "images": [
+          {
+            "id": "01a1ed35-d845-78c9-ac04-3807a4c64f5f",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/property_exterior/1794981077166-2ep58pn9vn.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a1ed35-d850-7835-af34-b7ee0b4a7e89",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/property_exterior/1794981077343-s4qgk2xqxz.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a1ed35-d851-7f8a-9923-a2356cf9563a",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/property_exterior/1794981077436-qmrzyv5aue.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a1ed35-d853-7a49-8b25-cda92ca06452",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/property_exterior/1794981077467-8ypkf2exsu.jpg",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a1ed35-d855-72bc-8f4c-f235db4b8dfb",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/property_exterior/1794981077707-7re0h9a6nq.jpg",
+            "sortOrder": 4,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a1ed35-d85e-7d82-a9c7-66c7927a3b8f",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/property_exterior/1794981077934-cysk3vrs0w.jpg",
+            "sortOrder": 5,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a1ed35-d86d-780c-8962-517a65c30f0b",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/property_exterior/1794981078017-x9o1wx602t.jpg",
+            "sortOrder": 6,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a1ed35-d87b-7e2d-9c05-a3ecfd313b58",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/property_exterior/1794981078298-egnyooyk3w.jpg",
+            "sortOrder": 7,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a1ed35-d87a-7235-b0e0-5bab0a924673",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/property_exterior/1794981078306-3p46703krs.jpg",
+            "sortOrder": 8,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a1ed35-d87a-7fff-81a1-bf2178bd607e",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/property_exterior/1794981078424-zpq4az95kj.jpg",
+            "sortOrder": 9,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a1ed35-d87e-793f-b3bc-ada9b6f24c96",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/property_exterior/1794981078472-nill2ba2bx.jpg",
+            "sortOrder": 10,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          }
+        ],
+        "nameEn": "K Beach Pension"
+      },
+      "roomtypes": [
+        {
+          "id": "5864db61-6e23-42d5-a6df-e9536900a9f4",
+          "name": "201호",
+          "images": [
+            {
+              "id": "01a1ed35-d889-79ee-9a9c-8957c65bd891",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_thumbnail/1794981078501-6gbw9zb9a6.jpg",
+              "sortOrder": 0,
+              "description": "",
+              "isSelected": true,
+              "blockId": "5864db61-6e23-42d5-a6df-e9536900a9f4",
+              "category": "roomtype_thumbnail"
+            },
+            {
+              "id": "01a1ed35-d89a-72a8-83df-3b106dcf185d",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981078836-7dkjxgmbx0.jpg",
+              "sortOrder": 0,
+              "description": "",
+              "isSelected": true,
+              "blockId": "5864db61-6e23-42d5-a6df-e9536900a9f4",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d8a6-77d8-84a3-e852d390e951",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981078979-nkl32v74eg.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": "5864db61-6e23-42d5-a6df-e9536900a9f4",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d8a6-78f1-a1e0-cf963ab5b66d",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981078971-5za7jvcyb4.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": "5864db61-6e23-42d5-a6df-e9536900a9f4",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d8a7-7ba1-a193-1b814e3e1145",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981079083-zrx325o4we.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": "5864db61-6e23-42d5-a6df-e9536900a9f4",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d8a5-7502-9f29-dd0f5855213f",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981079192-kouhntmqzd.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": "5864db61-6e23-42d5-a6df-e9536900a9f4",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d8b6-70bf-9aa5-e1d89e38e105",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981079189-c3atv0h727.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": "5864db61-6e23-42d5-a6df-e9536900a9f4",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d8cc-79bc-a435-08dddb84bf81",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981079221-lkh6osmcfd.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": "5864db61-6e23-42d5-a6df-e9536900a9f4",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d8d0-7a9b-a13f-986874a56855",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981079385-f6qg64w93o.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": "5864db61-6e23-42d5-a6df-e9536900a9f4",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d8d0-7abf-ae8d-dc4956edd198",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981079483-3woot9illi.jpg",
+              "sortOrder": 8,
+              "description": "",
+              "isSelected": true,
+              "blockId": "5864db61-6e23-42d5-a6df-e9536900a9f4",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d8d3-72a6-bdb6-386a88b09783",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981079517-eqal22tlbl.jpg",
+              "sortOrder": 9,
+              "description": "",
+              "isSelected": true,
+              "blockId": "5864db61-6e23-42d5-a6df-e9536900a9f4",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d8d4-79f7-8653-29f12fbad400",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981079576-zafdwzcur0.jpg",
+              "sortOrder": 10,
+              "description": "",
+              "isSelected": true,
+              "blockId": "5864db61-6e23-42d5-a6df-e9536900a9f4",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d8dd-718c-bedf-16276fd1687f",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981079761-8modk72e80.jpg",
+              "sortOrder": 0,
+              "description": "",
+              "isSelected": true,
+              "blockId": "5864db61-6e23-42d5-a6df-e9536900a9f4",
+              "category": "roomtype_exterior"
+            },
+            {
+              "id": "01a1ed35-d8f4-77d7-a82c-b78c8a0d8542",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981079762-a7ihdsaddp.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": "5864db61-6e23-42d5-a6df-e9536900a9f4",
+              "category": "roomtype_exterior"
+            },
+            {
+              "id": "01a1ed35-d8fd-701a-b7e2-429ed568d9c1",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981079938-cdb4qnzvqi.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": "5864db61-6e23-42d5-a6df-e9536900a9f4",
+              "category": "roomtype_exterior"
+            },
+            {
+              "id": "01a1ed35-d8fa-7119-a3eb-329574733e5f",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981079953-1qb5afq509.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": "5864db61-6e23-42d5-a6df-e9536900a9f4",
+              "category": "roomtype_exterior"
+            }
+          ],
+          "nameEn": "",
+          "groupName": ""
+        },
+        {
+          "id": "6e86cce6-59cc-402d-b74e-ae5ca3ac94a2",
+          "name": "301호",
+          "images": [
+            {
+              "id": "01a1ed35-d8f9-7b20-89b2-fe9c82f50b3f",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_thumbnail/1794981079959-av0g87tzds.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": "6e86cce6-59cc-402d-b74e-ae5ca3ac94a2",
+              "category": "roomtype_thumbnail"
+            },
+            {
+              "id": "01a1ed35-d8fc-724f-992f-6750c121f0c0",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981080073-26qi3ztmkp.jpg",
+              "sortOrder": 11,
+              "description": "",
+              "isSelected": true,
+              "blockId": "6e86cce6-59cc-402d-b74e-ae5ca3ac94a2",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d908-785a-af50-25127994e327",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981080240-hrpgw74fj2.jpg",
+              "sortOrder": 12,
+              "description": "",
+              "isSelected": true,
+              "blockId": "6e86cce6-59cc-402d-b74e-ae5ca3ac94a2",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d91f-7dcb-9896-7722591c25d7",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981080588-253wmv1acm.jpg",
+              "sortOrder": 13,
+              "description": "",
+              "isSelected": true,
+              "blockId": "6e86cce6-59cc-402d-b74e-ae5ca3ac94a2",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d925-7318-a689-383a60d69441",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981080618-5gwpx0m71f.jpg",
+              "sortOrder": 14,
+              "description": "",
+              "isSelected": true,
+              "blockId": "6e86cce6-59cc-402d-b74e-ae5ca3ac94a2",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d926-7e80-9b6c-fe5d07eac499",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981080830-8glk4f8hir.jpg",
+              "sortOrder": 15,
+              "description": "",
+              "isSelected": true,
+              "blockId": "6e86cce6-59cc-402d-b74e-ae5ca3ac94a2",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d926-7492-9897-6b712708dd5f",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981080736-fnmyuyqpmd.jpg",
+              "sortOrder": 16,
+              "description": "",
+              "isSelected": true,
+              "blockId": "6e86cce6-59cc-402d-b74e-ae5ca3ac94a2",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d926-796f-a7d0-9286d0cbee75",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981080638-yd3ujj32zn.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": "6e86cce6-59cc-402d-b74e-ae5ca3ac94a2",
+              "category": "roomtype_exterior"
+            },
+            {
+              "id": "01a1ed35-d930-79b3-8364-d10707a8b3d0",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981080839-yf6bq87gpd.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": "6e86cce6-59cc-402d-b74e-ae5ca3ac94a2",
+              "category": "roomtype_exterior"
+            },
+            {
+              "id": "01a1ed35-d948-7a8b-be80-a2e8430cf2b5",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981081059-odyhtzkfhx.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": "6e86cce6-59cc-402d-b74e-ae5ca3ac94a2",
+              "category": "roomtype_exterior"
+            }
+          ],
+          "nameEn": "",
+          "groupName": ""
+        },
+        {
+          "id": "52b5e71b-12df-462a-8d92-8cd073991648",
+          "name": "302호",
+          "images": [
+            {
+              "id": "01a1ed35-d951-78d3-88ee-0056f010c323",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_thumbnail/1794981081278-x6ca5151xu.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": "52b5e71b-12df-462a-8d92-8cd073991648",
+              "category": "roomtype_thumbnail"
+            },
+            {
+              "id": "01a1ed35-d951-77c7-a5d0-9c5f2a4fa737",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981081364-5hdwan3s1f.jpg",
+              "sortOrder": 17,
+              "description": "",
+              "isSelected": true,
+              "blockId": "52b5e71b-12df-462a-8d92-8cd073991648",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d951-7aea-9e59-694a3d2b1157",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981081384-n7vutdcwaa.jpg",
+              "sortOrder": 18,
+              "description": "",
+              "isSelected": true,
+              "blockId": "52b5e71b-12df-462a-8d92-8cd073991648",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d94f-7d7b-9f0f-860d3c948206",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981081615-dlp59oliz4.jpg",
+              "sortOrder": 19,
+              "description": "",
+              "isSelected": true,
+              "blockId": "52b5e71b-12df-462a-8d92-8cd073991648",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d95a-789b-a532-6b31063eeab3",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981081779-f3skrab4ir.jpg",
+              "sortOrder": 20,
+              "description": "",
+              "isSelected": true,
+              "blockId": "52b5e71b-12df-462a-8d92-8cd073991648",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d971-7220-a033-0935e0773cc4",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981081762-ovz1sd6ye4.jpg",
+              "sortOrder": 21,
+              "description": "",
+              "isSelected": true,
+              "blockId": "52b5e71b-12df-462a-8d92-8cd073991648",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d979-7659-9019-c11ba455cc3c",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981081762-shed6yuo8t.jpg",
+              "sortOrder": 22,
+              "description": "",
+              "isSelected": true,
+              "blockId": "52b5e71b-12df-462a-8d92-8cd073991648",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d979-7d80-8438-bb53efc26eb8",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981081785-5v62901iko.jpg",
+              "sortOrder": 23,
+              "description": "",
+              "isSelected": true,
+              "blockId": "52b5e71b-12df-462a-8d92-8cd073991648",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d97f-7820-aa46-360960cdceb1",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981082076-nl9rn1kor0.jpg",
+              "sortOrder": 24,
+              "description": "",
+              "isSelected": true,
+              "blockId": "52b5e71b-12df-462a-8d92-8cd073991648",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d97b-70cc-8c1b-d217044956e6",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981082043-x4ljncthkt.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": "52b5e71b-12df-462a-8d92-8cd073991648",
+              "category": "roomtype_exterior"
+            },
+            {
+              "id": "01a1ed35-d982-79e6-9948-1c89d107d97c",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981082244-wbqmo7y80y.jpg",
+              "sortOrder": 8,
+              "description": "",
+              "isSelected": true,
+              "blockId": "52b5e71b-12df-462a-8d92-8cd073991648",
+              "category": "roomtype_exterior"
+            },
+            {
+              "id": "01a1ed35-d99c-7d32-9789-b57b683f85af",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981082385-4al3exf0th.jpg",
+              "sortOrder": 9,
+              "description": "",
+              "isSelected": true,
+              "blockId": "52b5e71b-12df-462a-8d92-8cd073991648",
+              "category": "roomtype_exterior"
+            },
+            {
+              "id": "01a1ed35-d9a5-7f35-8e72-4b8cd724fe06",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981082630-tpubr7uf3h.jpg",
+              "sortOrder": 10,
+              "description": "",
+              "isSelected": true,
+              "blockId": "52b5e71b-12df-462a-8d92-8cd073991648",
+              "category": "roomtype_exterior"
+            }
+          ],
+          "nameEn": "",
+          "groupName": ""
+        },
+        {
+          "id": "0fda9a4c-0982-4283-b763-de264edcfc5c",
+          "name": "303호",
+          "images": [
+            {
+              "id": "01a1ed35-d9a0-7484-84d9-6bd21d30ae0c",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_thumbnail/1794981082704-9o159tss54.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": "0fda9a4c-0982-4283-b763-de264edcfc5c",
+              "category": "roomtype_thumbnail"
+            },
+            {
+              "id": "01a1ed35-d9a3-7430-adf6-410bf17b1df8",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981082707-zmdm755dd2.jpg",
+              "sortOrder": 25,
+              "description": "",
+              "isSelected": true,
+              "blockId": "0fda9a4c-0982-4283-b763-de264edcfc5c",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d9a9-78a4-9361-01d36945576b",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981082640-4vwa80irrm.jpg",
+              "sortOrder": 26,
+              "description": "",
+              "isSelected": true,
+              "blockId": "0fda9a4c-0982-4283-b763-de264edcfc5c",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d9a9-74d4-b03e-3ce477ef690a",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981082824-va65tush1g.jpg",
+              "sortOrder": 27,
+              "description": "",
+              "isSelected": true,
+              "blockId": "0fda9a4c-0982-4283-b763-de264edcfc5c",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d9c7-7196-a705-06848ef0e7c2",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981083062-p2oam1yli6.jpg",
+              "sortOrder": 28,
+              "description": "",
+              "isSelected": true,
+              "blockId": "0fda9a4c-0982-4283-b763-de264edcfc5c",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d9cb-7e99-82a4-511261989abc",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981083218-hdnzpd1gk3.jpg",
+              "sortOrder": 29,
+              "description": "",
+              "isSelected": true,
+              "blockId": "0fda9a4c-0982-4283-b763-de264edcfc5c",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d9cd-79d4-a2e2-d188360ce921",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981083265-lna4l9cvpg.jpg",
+              "sortOrder": 30,
+              "description": "",
+              "isSelected": true,
+              "blockId": "0fda9a4c-0982-4283-b763-de264edcfc5c",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d9cd-7ad5-8613-87c6c3e14e36",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981083335-yj32gom5qp.jpg",
+              "sortOrder": 31,
+              "description": "",
+              "isSelected": true,
+              "blockId": "0fda9a4c-0982-4283-b763-de264edcfc5c",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d9d5-714c-a8a0-7067c3e6f605",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981083381-sgi4g0ee6t.jpg",
+              "sortOrder": 32,
+              "description": "",
+              "isSelected": true,
+              "blockId": "0fda9a4c-0982-4283-b763-de264edcfc5c",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-d9d1-7d39-90eb-8404b51b3f7a",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981083452-taqja8mwk9.jpg",
+              "sortOrder": 11,
+              "description": "",
+              "isSelected": true,
+              "blockId": "0fda9a4c-0982-4283-b763-de264edcfc5c",
+              "category": "roomtype_exterior"
+            },
+            {
+              "id": "01a1ed35-d9f0-7cfe-b73e-4417ad0cad35",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981083571-nehs7eam60.jpg",
+              "sortOrder": 12,
+              "description": "",
+              "isSelected": true,
+              "blockId": "0fda9a4c-0982-4283-b763-de264edcfc5c",
+              "category": "roomtype_exterior"
+            },
+            {
+              "id": "01a1ed35-d9f6-733a-8d27-950a018e2b4a",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981083789-j66iapoz7o.jpg",
+              "sortOrder": 13,
+              "description": "",
+              "isSelected": true,
+              "blockId": "0fda9a4c-0982-4283-b763-de264edcfc5c",
+              "category": "roomtype_exterior"
+            },
+            {
+              "id": "01a1ed35-d9f4-7ab8-b0cd-95325b217b27",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981083814-ja4s28p8ks.jpg",
+              "sortOrder": 14,
+              "description": "",
+              "isSelected": true,
+              "blockId": "0fda9a4c-0982-4283-b763-de264edcfc5c",
+              "category": "roomtype_exterior"
+            }
+          ],
+          "nameEn": "",
+          "groupName": ""
+        },
+        {
+          "id": "c3a26802-7db1-42c6-979a-1fd3d366ca6b",
+          "name": "304호",
+          "images": [
+            {
+              "id": "01a1ed35-d9f5-769e-821c-e3c764cfb8f2",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_thumbnail/1794981083882-hhhxygril3.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": "c3a26802-7db1-42c6-979a-1fd3d366ca6b",
+              "category": "roomtype_thumbnail"
+            },
+            {
+              "id": "01a1ed35-d9f4-78cf-9b17-11570701d647",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981083889-udklbwz4mx.jpg",
+              "sortOrder": 33,
+              "description": "",
+              "isSelected": true,
+              "blockId": "c3a26802-7db1-42c6-979a-1fd3d366ca6b",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-da00-7a8d-ad7f-9c3c7c584a78",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981084018-2cq4tjojx1.jpg",
+              "sortOrder": 34,
+              "description": "",
+              "isSelected": true,
+              "blockId": "c3a26802-7db1-42c6-979a-1fd3d366ca6b",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-da1a-7cde-b8d8-97ca55bdb14e",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981084048-63i2vzqgit.jpg",
+              "sortOrder": 35,
+              "description": "",
+              "isSelected": true,
+              "blockId": "c3a26802-7db1-42c6-979a-1fd3d366ca6b",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-da1b-70a8-88cc-9bd602c0fea7",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981084447-xuydsfvpe5.jpg",
+              "sortOrder": 36,
+              "description": "",
+              "isSelected": true,
+              "blockId": "c3a26802-7db1-42c6-979a-1fd3d366ca6b",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-da1b-71c8-9325-4bea2cb0fd74",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981084464-btlw7amtzy.jpg",
+              "sortOrder": 37,
+              "description": "",
+              "isSelected": true,
+              "blockId": "c3a26802-7db1-42c6-979a-1fd3d366ca6b",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-da1c-7b47-8c7d-9ef6b31244bb",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981084545-dq9h6wrquf.jpg",
+              "sortOrder": 38,
+              "description": "",
+              "isSelected": true,
+              "blockId": "c3a26802-7db1-42c6-979a-1fd3d366ca6b",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-da1b-770c-b254-1914a02719db",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981084504-ztcmid8a6t.jpg",
+              "sortOrder": 39,
+              "description": "",
+              "isSelected": true,
+              "blockId": "c3a26802-7db1-42c6-979a-1fd3d366ca6b",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-da2e-7efb-9c40-0c640ea8fedd",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981084572-2xgqsdbvri.jpg",
+              "sortOrder": 40,
+              "description": "",
+              "isSelected": true,
+              "blockId": "c3a26802-7db1-42c6-979a-1fd3d366ca6b",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-da43-73d4-9363-c2aa4b06a054",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981084563-f730lfqs9l.jpg",
+              "sortOrder": 41,
+              "description": "",
+              "isSelected": true,
+              "blockId": "c3a26802-7db1-42c6-979a-1fd3d366ca6b",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-da44-7b6a-85e5-7ca73ce82d51",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981084927-wyh8zfmjzb.jpg",
+              "sortOrder": 15,
+              "description": "",
+              "isSelected": true,
+              "blockId": "c3a26802-7db1-42c6-979a-1fd3d366ca6b",
+              "category": "roomtype_exterior"
+            },
+            {
+              "id": "01a1ed35-da43-72e5-a406-c62c2b6d4115",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981085106-i05jrx32hd.jpg",
+              "sortOrder": 16,
+              "description": "",
+              "isSelected": true,
+              "blockId": "c3a26802-7db1-42c6-979a-1fd3d366ca6b",
+              "category": "roomtype_exterior"
+            },
+            {
+              "id": "01a1ed35-da42-7d8a-9f85-bfe98ded7e0d",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981085113-7qxzotyxpt.jpg",
+              "sortOrder": 17,
+              "description": "",
+              "isSelected": true,
+              "blockId": "c3a26802-7db1-42c6-979a-1fd3d366ca6b",
+              "category": "roomtype_exterior"
+            },
+            {
+              "id": "01a1ed35-da45-7ad0-92be-a67f190dc092",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981085195-x41y8ylwvj.jpg",
+              "sortOrder": 18,
+              "description": "",
+              "isSelected": true,
+              "blockId": "c3a26802-7db1-42c6-979a-1fd3d366ca6b",
+              "category": "roomtype_exterior"
+            }
+          ],
+          "nameEn": "",
+          "groupName": ""
+        },
+        {
+          "id": "7b3e9353-72c1-424f-bfdd-771b30c5232d",
+          "name": "401호",
+          "images": [
+            {
+              "id": "01a1ed35-da59-7ecb-b136-91f22433b0b3",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_thumbnail/1794981085253-thuji91t99.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": "7b3e9353-72c1-424f-bfdd-771b30c5232d",
+              "category": "roomtype_thumbnail"
+            },
+            {
+              "id": "01a1ed35-da73-7d74-aacd-d29a68c71a91",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981085288-kr2cp4g8ur.jpg",
+              "sortOrder": 42,
+              "description": "",
+              "isSelected": true,
+              "blockId": "7b3e9353-72c1-424f-bfdd-771b30c5232d",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-da6b-714a-a3b0-780a3e2c5404",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981085419-s0oc1fj39p.jpg",
+              "sortOrder": 43,
+              "description": "",
+              "isSelected": true,
+              "blockId": "7b3e9353-72c1-424f-bfdd-771b30c5232d",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-da77-77b0-9fbd-8d6aeb29780c",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981085638-wh7qh1ikv3.jpg",
+              "sortOrder": 44,
+              "description": "",
+              "isSelected": true,
+              "blockId": "7b3e9353-72c1-424f-bfdd-771b30c5232d",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-da74-7731-bdb7-b17af87b53f9",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981085721-t4iezgf1cu.jpg",
+              "sortOrder": 45,
+              "description": "",
+              "isSelected": true,
+              "blockId": "7b3e9353-72c1-424f-bfdd-771b30c5232d",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-da74-74b9-9e8a-feae357755a6",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981085741-b5x8bebdni.jpg",
+              "sortOrder": 46,
+              "description": "",
+              "isSelected": true,
+              "blockId": "7b3e9353-72c1-424f-bfdd-771b30c5232d",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-da83-754e-917a-a786a5c5ed5b",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981085858-zsksd7jvqz.jpg",
+              "sortOrder": 47,
+              "description": "",
+              "isSelected": true,
+              "blockId": "7b3e9353-72c1-424f-bfdd-771b30c5232d",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-da94-7eaf-a68d-2680d605367c",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981086007-8sh9o5421l.jpg",
+              "sortOrder": 48,
+              "description": "",
+              "isSelected": true,
+              "blockId": "7b3e9353-72c1-424f-bfdd-771b30c5232d",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-da9e-7569-b333-ecf7b376446f",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981086017-i0rj01gino.jpg",
+              "sortOrder": 49,
+              "description": "",
+              "isSelected": true,
+              "blockId": "7b3e9353-72c1-424f-bfdd-771b30c5232d",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-da9d-7001-ab0e-b2fd1d62c534",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981086215-rttlcxqy65.jpg",
+              "sortOrder": 50,
+              "description": "",
+              "isSelected": true,
+              "blockId": "7b3e9353-72c1-424f-bfdd-771b30c5232d",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-da9c-7c40-a18c-c9bca8af42d0",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981086187-r9fx3ra2bn.jpg",
+              "sortOrder": 19,
+              "description": "",
+              "isSelected": true,
+              "blockId": "7b3e9353-72c1-424f-bfdd-771b30c5232d",
+              "category": "roomtype_exterior"
+            },
+            {
+              "id": "01a1ed35-da9d-7320-98ab-e8dde9ce24f9",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981086273-stjpo64ogb.jpg",
+              "sortOrder": 20,
+              "description": "",
+              "isSelected": true,
+              "blockId": "7b3e9353-72c1-424f-bfdd-771b30c5232d",
+              "category": "roomtype_exterior"
+            },
+            {
+              "id": "01a1ed35-daae-70d4-ac63-b4f9a3d66770",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981086389-io5mh8ylt3.jpg",
+              "sortOrder": 21,
+              "description": "",
+              "isSelected": true,
+              "blockId": "7b3e9353-72c1-424f-bfdd-771b30c5232d",
+              "category": "roomtype_exterior"
+            },
+            {
+              "id": "01a1ed35-dabe-70b5-8dc4-0deb297286c2",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981086398-wi9oondlg6.jpg",
+              "sortOrder": 22,
+              "description": "",
+              "isSelected": true,
+              "blockId": "7b3e9353-72c1-424f-bfdd-771b30c5232d",
+              "category": "roomtype_exterior"
+            }
+          ],
+          "nameEn": "",
+          "groupName": ""
+        },
+        {
+          "id": "c9f9ecc9-5fca-4d61-a316-79b768959d4a",
+          "name": "402호",
+          "images": [
+            {
+              "id": "01a1ed35-dac6-7d41-a3df-c07d1fd69cd7",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_thumbnail/1794981086715-sljrpr4jlh.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": "c9f9ecc9-5fca-4d61-a316-79b768959d4a",
+              "category": "roomtype_thumbnail"
+            },
+            {
+              "id": "01a1ed35-dac7-79a4-87d9-d4cc7fd6e3b0",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981086727-wuc48heddu.jpg",
+              "sortOrder": 51,
+              "description": "",
+              "isSelected": true,
+              "blockId": "c9f9ecc9-5fca-4d61-a316-79b768959d4a",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-dac5-74e0-865d-ee3135f95446",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981086768-ugrekvxowe.jpg",
+              "sortOrder": 52,
+              "description": "",
+              "isSelected": true,
+              "blockId": "c9f9ecc9-5fca-4d61-a316-79b768959d4a",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-dad3-76fb-a19f-7e7be6c262eb",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981086846-finbhg8cjs.jpg",
+              "sortOrder": 53,
+              "description": "",
+              "isSelected": true,
+              "blockId": "c9f9ecc9-5fca-4d61-a316-79b768959d4a",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-dad9-7487-8a1a-c8ad33b04982",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981086863-b7ijhnwwkd.jpg",
+              "sortOrder": 54,
+              "description": "",
+              "isSelected": true,
+              "blockId": "c9f9ecc9-5fca-4d61-a316-79b768959d4a",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-dae6-7594-8bbb-241834584bda",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981087100-tg2whhh2wu.jpg",
+              "sortOrder": 55,
+              "description": "",
+              "isSelected": true,
+              "blockId": "c9f9ecc9-5fca-4d61-a316-79b768959d4a",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-daf3-7a38-9c5f-43dfdb54e848",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981087194-j65rjxpt4q.jpg",
+              "sortOrder": 56,
+              "description": "",
+              "isSelected": true,
+              "blockId": "c9f9ecc9-5fca-4d61-a316-79b768959d4a",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-daf2-7624-9001-5b2ab819cd2f",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981087297-w3j13euklz.jpg",
+              "sortOrder": 57,
+              "description": "",
+              "isSelected": true,
+              "blockId": "c9f9ecc9-5fca-4d61-a316-79b768959d4a",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-daf3-7388-9104-271c77fb7c25",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981087397-bm72sdce05.jpg",
+              "sortOrder": 58,
+              "description": "",
+              "isSelected": true,
+              "blockId": "c9f9ecc9-5fca-4d61-a316-79b768959d4a",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-dafb-73da-99f9-c716cda55b75",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981087423-d6239rxy7q.jpg",
+              "sortOrder": 23,
+              "description": "",
+              "isSelected": true,
+              "blockId": "c9f9ecc9-5fca-4d61-a316-79b768959d4a",
+              "category": "roomtype_exterior"
+            },
+            {
+              "id": "01a1ed35-db04-76d5-b09a-901ceea11759",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981087499-lgv09p1s7w.jpg",
+              "sortOrder": 24,
+              "description": "",
+              "isSelected": true,
+              "blockId": "c9f9ecc9-5fca-4d61-a316-79b768959d4a",
+              "category": "roomtype_exterior"
+            },
+            {
+              "id": "01a1ed35-db0d-77f9-86fd-48b3bd17d638",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981087521-ac8tx1837x.jpg",
+              "sortOrder": 25,
+              "description": "",
+              "isSelected": true,
+              "blockId": "c9f9ecc9-5fca-4d61-a316-79b768959d4a",
+              "category": "roomtype_exterior"
+            },
+            {
+              "id": "01a1ed35-db1c-727a-99a0-ff450dc7068c",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981087560-we5syvhwn7.jpg",
+              "sortOrder": 26,
+              "description": "",
+              "isSelected": true,
+              "blockId": "c9f9ecc9-5fca-4d61-a316-79b768959d4a",
+              "category": "roomtype_exterior"
+            }
+          ],
+          "nameEn": "",
+          "groupName": ""
+        },
+        {
+          "id": "f37df1e2-66f0-414c-8430-401ed805dcd3",
+          "name": "403호",
+          "images": [
+            {
+              "id": "01a1ed35-db1c-79b9-ae13-84897d7071bb",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_thumbnail/1794981087757-8t5fxzedhz.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": "f37df1e2-66f0-414c-8430-401ed805dcd3",
+              "category": "roomtype_thumbnail"
+            },
+            {
+              "id": "01a1ed35-db1e-7508-832d-49cb6a3cf63f",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981087774-nc5td3iuyx.jpg",
+              "sortOrder": 59,
+              "description": "",
+              "isSelected": true,
+              "blockId": "f37df1e2-66f0-414c-8430-401ed805dcd3",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-db29-79f8-a5dd-b45b91450f18",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981088024-d1hm0zh02j.jpg",
+              "sortOrder": 60,
+              "description": "",
+              "isSelected": true,
+              "blockId": "f37df1e2-66f0-414c-8430-401ed805dcd3",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-db2d-7cda-8b52-c089bd6e6ac1",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981088115-vf1pb9eblf.jpg",
+              "sortOrder": 61,
+              "description": "",
+              "isSelected": true,
+              "blockId": "f37df1e2-66f0-414c-8430-401ed805dcd3",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-db34-70fc-ae33-82b14317bfc1",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981088110-b53rvyhqgy.jpg",
+              "sortOrder": 62,
+              "description": "",
+              "isSelected": true,
+              "blockId": "f37df1e2-66f0-414c-8430-401ed805dcd3",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-db4a-7af9-aabc-adfbb9469076",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981088187-co6t8ow70s.jpg",
+              "sortOrder": 63,
+              "description": "",
+              "isSelected": true,
+              "blockId": "f37df1e2-66f0-414c-8430-401ed805dcd3",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-db4a-7964-a822-a38f130fdb7e",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981088195-vj5trcgzsl.jpg",
+              "sortOrder": 64,
+              "description": "",
+              "isSelected": true,
+              "blockId": "f37df1e2-66f0-414c-8430-401ed805dcd3",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-db46-71e0-a958-9f528f42d2e6",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981088225-qkus7sklyp.jpg",
+              "sortOrder": 65,
+              "description": "",
+              "isSelected": true,
+              "blockId": "f37df1e2-66f0-414c-8430-401ed805dcd3",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-db52-7476-9bfb-3838301168d0",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981088447-nf1hy1a78g.jpg",
+              "sortOrder": 66,
+              "description": "",
+              "isSelected": true,
+              "blockId": "f37df1e2-66f0-414c-8430-401ed805dcd3",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-db56-7f01-92f0-00276a83dd37",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981088595-75i1din88v.jpg",
+              "sortOrder": 67,
+              "description": "",
+              "isSelected": true,
+              "blockId": "f37df1e2-66f0-414c-8430-401ed805dcd3",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-db62-7611-b61a-1dd03cfcec25",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981088579-6w0t64o2qo.jpg",
+              "sortOrder": 27,
+              "description": "",
+              "isSelected": true,
+              "blockId": "f37df1e2-66f0-414c-8430-401ed805dcd3",
+              "category": "roomtype_exterior"
+            },
+            {
+              "id": "01a1ed35-db76-726d-a36a-70e099c7a2cd",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981088654-qivawjsz2f.jpg",
+              "sortOrder": 28,
+              "description": "",
+              "isSelected": true,
+              "blockId": "f37df1e2-66f0-414c-8430-401ed805dcd3",
+              "category": "roomtype_exterior"
+            },
+            {
+              "id": "01a1ed35-db76-760b-a80f-edca194932a6",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981088706-zp7976rgro.jpg",
+              "sortOrder": 29,
+              "description": "",
+              "isSelected": true,
+              "blockId": "f37df1e2-66f0-414c-8430-401ed805dcd3",
+              "category": "roomtype_exterior"
+            },
+            {
+              "id": "01a1ed35-db71-7889-8843-8dd728b30db2",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981088793-dkft7p79mt.jpg",
+              "sortOrder": 30,
+              "description": "",
+              "isSelected": true,
+              "blockId": "f37df1e2-66f0-414c-8430-401ed805dcd3",
+              "category": "roomtype_exterior"
+            }
+          ],
+          "nameEn": "",
+          "groupName": ""
+        },
+        {
+          "id": "88d1ac9b-2388-4144-8b23-773594fdf859",
+          "name": "404호",
+          "images": [
+            {
+              "id": "01a1ed35-db87-745f-8d15-dfa2598d8548",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_thumbnail/1794981088901-adk8evipu7.jpg",
+              "sortOrder": 8,
+              "description": "",
+              "isSelected": true,
+              "blockId": "88d1ac9b-2388-4144-8b23-773594fdf859",
+              "category": "roomtype_thumbnail"
+            },
+            {
+              "id": "01a1ed35-db81-7fe0-abd4-176d06dfc59a",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981088941-02ydgmsq0h.jpg",
+              "sortOrder": 68,
+              "description": "",
+              "isSelected": true,
+              "blockId": "88d1ac9b-2388-4144-8b23-773594fdf859",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-db90-7529-907c-1ea9079364f4",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981089082-a37i2n9g6u.jpg",
+              "sortOrder": 69,
+              "description": "",
+              "isSelected": true,
+              "blockId": "88d1ac9b-2388-4144-8b23-773594fdf859",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-db9d-7072-8a29-b90840f52c0b",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981089173-3am64ckvw2.jpg",
+              "sortOrder": 70,
+              "description": "",
+              "isSelected": true,
+              "blockId": "88d1ac9b-2388-4144-8b23-773594fdf859",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-dba0-7cc9-a9e5-5d50baa124c6",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981089338-1t55viynz3.jpg",
+              "sortOrder": 71,
+              "description": "",
+              "isSelected": true,
+              "blockId": "88d1ac9b-2388-4144-8b23-773594fdf859",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-db9e-754b-8434-8057ffb9bd59",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981089337-910nu0r9qe.jpg",
+              "sortOrder": 72,
+              "description": "",
+              "isSelected": true,
+              "blockId": "88d1ac9b-2388-4144-8b23-773594fdf859",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-dbab-784a-9fb6-e14d3dc9183f",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981089475-x4c9uhhqty.jpg",
+              "sortOrder": 73,
+              "description": "",
+              "isSelected": true,
+              "blockId": "88d1ac9b-2388-4144-8b23-773594fdf859",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-dbb4-7f20-9dfd-3d8355727a24",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981089418-u6720ma1oh.jpg",
+              "sortOrder": 74,
+              "description": "",
+              "isSelected": true,
+              "blockId": "88d1ac9b-2388-4144-8b23-773594fdf859",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-dbba-78cc-9005-beb9f882b92c",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981089524-tzoq3k0sbw.jpg",
+              "sortOrder": 75,
+              "description": "",
+              "isSelected": true,
+              "blockId": "88d1ac9b-2388-4144-8b23-773594fdf859",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-dbc4-7ab0-b46c-abb1ecf11a36",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981089717-ljbbm52n5e.jpg",
+              "sortOrder": 76,
+              "description": "",
+              "isSelected": true,
+              "blockId": "88d1ac9b-2388-4144-8b23-773594fdf859",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-dbca-7da9-b081-360f3b27e60c",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_interior/1794981089719-6089u79qte.jpg",
+              "sortOrder": 77,
+              "description": "",
+              "isSelected": true,
+              "blockId": "88d1ac9b-2388-4144-8b23-773594fdf859",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a1ed35-dbca-7f84-9d46-83b38b29082a",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981089998-xfbo5i8mf2.jpg",
+              "sortOrder": 31,
+              "description": "",
+              "isSelected": true,
+              "blockId": "88d1ac9b-2388-4144-8b23-773594fdf859",
+              "category": "roomtype_exterior"
+            },
+            {
+              "id": "01a1ed35-dc30-764d-8fac-ecf7ea969515",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981090048-f9dkb2el9o.jpg",
+              "sortOrder": 32,
+              "description": "",
+              "isSelected": true,
+              "blockId": "88d1ac9b-2388-4144-8b23-773594fdf859",
+              "category": "roomtype_exterior"
+            },
+            {
+              "id": "01a1ed35-dc37-797d-b364-5990ec90e1b0",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981090055-gqgqjlyjio.jpg",
+              "sortOrder": 33,
+              "description": "",
+              "isSelected": true,
+              "blockId": "88d1ac9b-2388-4144-8b23-773594fdf859",
+              "category": "roomtype_exterior"
+            },
+            {
+              "id": "01a1ed35-dc38-7efb-bebf-9b61028c4b78",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1ed35-8c36-7aa0-acd6-46498496ca37/roomtype_exterior/1794981090189-q7ev2ykpdj.jpg",
+              "sortOrder": 34,
+              "description": "",
+              "isSelected": true,
+              "blockId": "88d1ac9b-2388-4144-8b23-773594fdf859",
+              "category": "roomtype_exterior"
+            }
+          ],
+          "nameEn": "",
+          "groupName": ""
+        }
+      ],
+      "footer": {
+        "ruralStayMark": null,
+        "ruralStayMarks": [ ]
+      }
+    }
+  }
+}
